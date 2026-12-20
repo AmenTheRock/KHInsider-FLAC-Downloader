@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#0d0d0d" stroke="#ff4a6e" stroke-width="4"/>
+  <path d="M32 12 v26" stroke="#ff4a6e" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M20 28 L32 40 L44 28" stroke="#ff4a6e" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="32" y="56" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#e0e0e0" text-anchor="middle">FLAC</text>
+</svg>

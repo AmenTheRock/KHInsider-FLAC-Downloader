@@ -35,6 +35,9 @@ Greasy Fork reviews scripts against its code rules. This script complies:
       `https://raw.githubusercontent.com/AmenTheRock/KHInsider-FLAC-Downloader/main/icon.svg`
 - [x] `@namespace` / `@homepageURL` point at this repo, so the listing stays linked
       to its source.
+- [x] `@updateURL` / `@downloadURL` point at the GitHub raw file so users who
+      install from the repo auto-update. Greasy Fork replaces those URLs for
+      installs made from its own listing, so the two sources never conflict.
 
 ## Listing text
 

@@ -12,7 +12,7 @@ want to install and use it, read [README.md](README.md) instead.
 | `README.md` | User-facing documentation. Keep it free of maintainer/build talk. |
 | `GREASYFORK.md` | How to publish and update the listing on Greasy Fork. |
 | `LICENSE` | MIT. |
-| `icon.svg` | Vector version of the icon (the script itself embeds a PNG data URI). |
+| `icon.svg` | Vector version of the icon, shown as the README logo (the script itself embeds a PNG data URI). |
 
 ## Principles
 
@@ -109,18 +109,23 @@ existing block, adjust the routing tables, and assert on `r.mock` /
 
 1. Bump `@version` (semver: patch = fixes, minor = features, major = breaking UI or
    metadata changes).
-2. Run the harness and the manual QA checklist above.
-3. Update the version history in `README.md` (user-visible changes only).
-4. Commit, tag `vX.Y.Z`, and publish a GitHub Release with notes; attach the
+2. If the `.user.js` file was renamed or the default branch changed, update the
+   `@updateURL` / `@downloadURL` URLs in the metadata block — GitHub installs get
+   their auto-updates from those raw URLs.
+3. Run the harness and the manual QA checklist above.
+4. Update the version history in `README.md` (user-visible changes only).
+5. Commit, tag `vX.Y.Z`, and publish a GitHub Release with notes; attach the
    `.user.js` file to the release.
-5. Sync the Greasy Fork listing — see [GREASYFORK.md](GREASYFORK.md). The listing
+6. Sync the Greasy Fork listing — see [GREASYFORK.md](GREASYFORK.md). The listing
    code must byte-match the repo file.
-6. If the icon changes: regenerate the 32×32 PNG, base64 it, and update the `@icon`
+7. If the icon changes: regenerate the 32×32 PNG, base64 it, and update the `@icon`
    data URI in the metadata block, plus `icon.svg` in the repo.
 
 ## Review checklist for PRs
 
 - [ ] Metadata block valid; `@connect` changes justified
+- [ ] `@updateURL` / `@downloadURL` still point at the correct raw path (renames
+      or branch changes silently break auto-update for GitHub installs)
 - [ ] No new external code without a pinned, whitelisted source
 - [ ] Filename sanitization still Windows-safe (no `\ / : * ? " < > |`, no trailing
       dots/spaces, ≤ 180 chars before extension)

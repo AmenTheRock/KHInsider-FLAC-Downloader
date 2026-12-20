@@ -1,4 +1,13 @@
-# KHInsider FLAC Downloader
+<div align="center">
+  <img src="icon.svg" alt="KHInsider FLAC Downloader logo" width="112" />
+  <h1>KHInsider FLAC Downloader</h1>
+  <p><strong>One-click batch downloads of FLAC (or MP3) soundtracks from KHInsider album pages.</strong></p>
+  <p>
+    <a href="https://raw.githubusercontent.com/AmenTheRock/KHInsider-FLAC-Downloader/main/KHInsider-FLAC-Downloader.user.js">Install from GitHub</a>
+    &middot;
+    <a href="https://github.com/AmenTheRock/KHInsider-FLAC-Downloader/issues">Report a problem</a>
+  </p>
+</div>
 
 A userscript that adds a one-click batch downloader to every album page on
 [downloads.khinsider.com](https://downloads.khinsider.com). Open an album, press one
@@ -38,6 +47,17 @@ offers it, with an optional automatic MP3 fallback.
 
 Search for **KHInsider FLAC Downloader** on [greasyfork.org](https://greasyfork.org)
 and click the green Install button.
+
+### Updates
+
+Installs from GitHub update themselves: the script declares its raw GitHub location
+in its metadata block, so Tampermonkey, Violentmonkey and Greasemonkey check
+`raw.githubusercontent.com` for a newer version on their own schedule and offer a
+one-click update. To force a check right away, run your manager's update action
+(Tampermonkey: dashboard → Utilities tab → *Check for userscript updates*).
+Installs from Greasy Fork update through Greasy Fork itself. If you installed an
+earlier release by pasting the code into the editor, run the update check once —
+from version 2.1.2 on, updates are found automatically.
 
 ## Usage
 
@@ -99,6 +119,8 @@ Include the album URL and the panel log contents — it makes bugs much easier t
 
 ## Version history
 
+- **2.1.2** — installs from GitHub now auto-update: the script declares its raw
+  GitHub location so userscript managers can check for and deliver new versions.
 - **2.1.1** — track numbers are now read from the real song-list row layout
   (khinsider puts the play-icon cell first), and the script only asks your
   userscript manager for the domains the site actually uses today.

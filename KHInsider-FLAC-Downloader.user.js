@@ -1,10 +1,12 @@
 // ==UserScript==
 // @name         KHInsider FLAC Downloader
 // @namespace    https://github.com/AmenTheRock/KHInsider-FLAC-Downloader
-// @version      2.1.1
+// @version      2.1.2
 // @description  Batch-download soundtrack files from a KHInsider album page: FLAC with optional MP3 fallback, live progress, retries, mirror failover and polite rate limiting.
 // @author       AmenTheRock
 // @license      MIT
+// @updateURL    https://raw.githubusercontent.com/AmenTheRock/KHInsider-FLAC-Downloader/main/KHInsider-FLAC-Downloader.user.js
+// @downloadURL  https://raw.githubusercontent.com/AmenTheRock/KHInsider-FLAC-Downloader/main/KHInsider-FLAC-Downloader.user.js
 // @homepageURL  https://github.com/AmenTheRock/KHInsider-FLAC-Downloader
 // @supportURL   https://github.com/AmenTheRock/KHInsider-FLAC-Downloader/issues
 // @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAACPElEQVR4nO2XP4viYBDGH5MgCnopRBuxEdsI/jlBwoGCQZLWahtBi1h54OcQQbHS5iLcR7CwsPIaCxtNLVhoExsRQRTUay5LInFNsphrdiCEJDPz/Jj3zSTj8vv9N2hs/6OCV9q3P79014ST4kYaLrUC6oN7wlcBqDqEk+JaDVXTdRN+3pwS15oKQDzxe7lRnwnWbii7FfzvFfgC+AKwBGC2VVtp6aYB1KTPkpv1swRwn+xRcrN+lgGMmowZMTPNyfQSWO10Zv0tbUKzSa3AWn4NnyW3WilbfeCRiJ0Pku1GpIrdnz8FEIvFIMuy7iiVSu/36/W6IcTvt++QZRnNZlP3PBKJoNPpYDKZYDqdYjAYgCRJnY/h/0C/30e329WBPTKappHNZnG73ZDL5eD1enE8HuHz+SBJEo7HIyqVCvb7PcrlMkiSxOVyMa6AHeM4DhRFYTgcwuPxIJ/PAwAKhQJCoRB6vR6WyyW22y1arRbO57Mu3hBAFMX3JYjH4x8C8DyP0+mEdruN6/UKQRAAAOFwGACwXq8/jDcE6Pf7YBgGDMNgsVg8DA4Gg0in05jNZlAUBfP5HCzLgqZpbDYbHYglALNWLBZBEARYloUsy0gkEqAoChzHYTweQ1EUiKKIaDSKQCCARqMBt9ttH0C7NLVaDTzPY7fbIZVKgWEYZDIZHA4HCIKAw+GAarWK1WoFSZIwGo2QTCZ1GxD4Nxk5OZgA+kGI0Ao7ORuqmi7tdOwEgFYcuNsDTs6Gqv0FlNvvyqGvLcYAAAAASUVORK5CYII=

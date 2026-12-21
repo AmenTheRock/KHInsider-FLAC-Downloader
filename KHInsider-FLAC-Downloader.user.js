@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         KHInsider FLAC Downloader
 // @namespace    https://github.com/AmenTheRock/KHInsider-FLAC-Downloader
-// @version      2.1.2
-// @description  Batch-download soundtrack files from a KHInsider album page: FLAC with optional MP3 fallback, live progress, retries, mirror failover and polite rate limiting.
+// @version      2.1.3
+// @description  One-click batch downloader for any KHInsider album page. Grabs every track in FLAC (MP3 fallback automatic), numbers files to keep album order, retries failures, hops between mirrors and shows live progress. Rate-limits itself so the site doesn't suffocate.
 // @author       AmenTheRock
 // @license      MIT
 // @updateURL    https://raw.githubusercontent.com/AmenTheRock/KHInsider-FLAC-Downloader/main/KHInsider-FLAC-Downloader.user.js

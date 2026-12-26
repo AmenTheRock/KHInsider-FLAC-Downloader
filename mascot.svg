@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="KHInsider FLAC Downloader Agetha Mascot Logo">
+  <defs>
+    <linearGradient id="ins-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0d0d"/>
+      <stop offset="1" stop-color="#1a0c12"/>
+    </linearGradient>
+    <clipPath id="ins-clip">
+      <rect x="1" y="1" width="62" height="62" rx="14.5"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="62" height="62" rx="14.5" fill="url(#ins-bg)"/>
+
+  <g clip-path="url(#ins-clip)">
+    <path d="M0 16 L64 16 L64 64 L0 64 Z" fill="#1f0912"/>
+    <path d="M8 64 L7 43 Q6 23 12 14 L52 14 Q58 23 57 43 L56 64 Z" fill="#cfc1c9"/>
+
+    <path d="M0 22 L7.5 20 L6 60 L0 62 Z" fill="#b81d45"/>
+    <path d="M56.5 20 L64 22 L64 62 L58 60 Z" fill="#b81d45"/>
+
+    <path d="M0 0 L18 0 L14 23.5 L6 27 L0 29 Z" fill="#541127"/>
+    <path d="M0 15 L10 21" stroke="#240710" stroke-width="0.9" stroke-linecap="round"/>
+
+    <path d="M15 0 L64 0 L64 26 L56 21 L49 32.5 Q32 25.5 12.5 23.5 Z" fill="#ff4a6e"/>
+    <path d="M33 13.5 L55 19 M38 0 L42 22" stroke="#6b102c" stroke-width="0.9" stroke-linecap="round"/>
+    <path d="M52 0 L64 0 L64 12 L56 11 Z" fill="#ff8fab"/>
+
+    <g transform="translate(10.5, 11.5) rotate(-9)">
+      <path d="M-2.2 5.4 Q-3.2 4.5 -2 3.7 L19.6 3.7 C22 3.7, 22 6.7, 19.6 6.7 L-2 6.7 Q-3.2 5.9 -2.2 5.4 Z" fill="#dce1ec" stroke="#141418" stroke-width="0.85" stroke-linejoin="round"/>
+      <path d="M17.8 5.2 h2.1" stroke="#141418" stroke-width="0.8" stroke-linecap="round"/>
+      <path d="M0 1.4 Q0 0 1.4 0 L14.2 0 L17.5 3.3 L17.5 9 Q17.5 10.4 16.1 10.4 L1.4 10.4 Q0 10.4 0 9 Z" fill="#f7f8fc" stroke="#141418" stroke-width="0.9"/>
+      <rect x="0.9" y="0.9" width="1.5" height="8.6" rx="0.5" fill="#4eff91"/>
+      <path d="M14.2 0 L14.2 3.3 L17.5 3.3 Z" fill="#cbd2e0" stroke="#141418" stroke-width="0.75" stroke-linejoin="round"/>
+      <g transform="translate(3.3, 4.3)" stroke="#141418" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M0 0 h1.8 M0 0 v4 M0 1.9 h1.4"/>
+        <path d="M2.8 0 v4 h1.7"/>
+        <path d="M5.4 4 L6.3 0 L7.2 4 M5.7 2.7 h1.2"/>
+        <path d="M10.1 0.4 C9.1 -0.2 8.2 0.6 8.2 2 C8.2 3.4 9.1 4.2 10.1 3.6"/>
+      </g>
+    </g>
+
+    <g transform="translate(17.5, 35) rotate(7)">
+      <path d="M-6.2 0 L6.2 0 C6.2 5.4, -6.2 5.4, -6.2 0 Z" fill="#ff4a6e" stroke="#1f0a13" stroke-width="1.45" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(46.5, 35) rotate(-7)">
+      <path d="M-6.2 0 L6.2 0 C6.2 5.4, -6.2 5.4, -6.2 0 Z" fill="#ff4a6e" stroke="#1f0a13" stroke-width="1.45" stroke-linejoin="round"/>
+    </g>
+
+    <path d="M25 51.5 Q34 54.5 41 47.5" fill="none" stroke="#1f0a13" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+
+  <rect x="1" y="1" width="62" height="62" rx="14.5" fill="none" stroke="#ff4a6e" stroke-width="1.2" opacity="0.55"/>
+</svg>

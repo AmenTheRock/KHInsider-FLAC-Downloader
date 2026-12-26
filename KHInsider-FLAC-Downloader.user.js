@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         KHInsider FLAC Downloader
 // @namespace    https://github.com/AmenTheRock/KHInsider-FLAC-Downloader
-// @version      2.1.3
+// @version      2.1.4
 // @description  One-click batch downloader for any KHInsider album page. Grabs every track in FLAC (MP3 fallback automatic), numbers files to keep album order, retries failures, hops between mirrors and shows live progress. Rate-limits itself so the site doesn't suffocate.
 // @author       AmenTheRock
 // @license      MIT

@@ -1,6 +1,6 @@
 <div align="center">
   <img src="icon.svg" alt="KHInsider FLAC Downloader logo" width="112" />
-  <img src="mascot.svg" alt="KHInsider Agetha mascot" width="112" />
+  <img src="mascot.svg" alt="KHInsider Insider mascot" width="112" />
   <h1>KHInsider FLAC Downloader</h1>
   <p><strong>One-click batch downloads of FLAC (or MP3) soundtracks from KHInsider album pages.</strong></p>
   <p>
